@@ -1,0 +1,136 @@
+:root {
+    --primary: #065084;
+    --accent: #0F828C;
+    --soft: #78B9B5;
+    --white: #ffffff;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, var(--soft), var(--accent));
+    font-family: "Segoe UI", Arial;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container */
+.container {
+    background: var(--white);
+    width: 750px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    animation: fadeIn 0.7s ease;
+}
+
+/* Headings */
+h1 {
+    color: var(--primary);
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+h2 {
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: var(--primary);
+    margin-top: 25px;
+}
+
+/* Inputs */
+label {
+    font-weight: bold;
+    color: var(--primary);
+    margin-top: 10px;
+}
+
+textarea, input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid var(--accent);
+    margin-bottom: 15px;
+    background: #F7FFFF;
+    font-size: 15px;
+    transition: all 0.25s ease;
+}
+
+textarea:focus, input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 10px var(--soft);
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+/* Buttons */
+button {
+    width: 32%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+button:hover {
+    background: var(--accent);
+}
+
+/* Output Boxes */
+#keywordBox, #visualBox {
+    border: 3px solid var(--primary);
+    border-radius: 12px;
+    padding: 15px;
+    background: #F0FFFF;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+#visual, #keywordTable {
+    white-space: pre-wrap;
+    font-size: 15px;
+    color: #002b42;
+}
+
+/* Table */
+.keyword-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.keyword-table th {
+    background: var(--primary);
+    color: white;
+}
+
+.keyword-table th,
+.keyword-table td {
+    border: 1px solid var(--accent);
+    padding: 8px;
+    text-align: center;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Column Highlight */
+.highlight {
+    background: yellow;
+    font-weight: bold;
+}

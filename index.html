@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Information Security Project - Columnar Transposition Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>INFORMATION SECURITY PROJECT</h1>
+    <h2>Single Columnar Transposition Cipher</h2>
+
+    <label>Enter Message:</label>
+    <textarea id="message" placeholder="Enter text"></textarea>
+
+    <label>Enter Keyword (A–Z only):</label>
+    <input type="text" id="keyword" oninput="forceUpper(this)" placeholder="Example: SECRET">
+
+    <div class="buttons">
+        <button onclick="encryptMessage()">Encrypt</button>
+        <button onclick="decryptMessage()">Decrypt</button>
+        <button onclick="showSteps()">Show Steps</button>
+    </div>
+
+    <h3>Output</h3>
+    <textarea id="output" readonly></textarea>
+
+    <h3>Cipher Details</h3>
+    <div id="keywordBox">
+        <div id="keywordTable"></div>
+    </div>
+
+    <h3>Visualization</h3>
+    <div id="visualBox">
+        <div id="visual"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
